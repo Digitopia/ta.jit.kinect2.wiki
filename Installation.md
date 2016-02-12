@@ -2,8 +2,7 @@ The ta.jit.kinect2 external requires a MS Kinect v2, Apple operative system (OS 
 
 Following all the steps (here or given in another site) accurately: 
 
-1) Install 'libfreenect2' from here: https://github.com/OpenKinect/libfreenect2
- Follow the steps given on the README.md file
+1) Install 'libfreenect2' from here: https://github.com/OpenKinect/libfreenect2. Follow the steps given on the README.md file
 
 2) First check if your device is working correctly. To do that compile and install libfreenect2 example "Protonect" (instructions are on the README file of libfreenect2). Then run the Protonect example. 
 Common problems: 
@@ -22,7 +21,7 @@ The ta.jit.kinect2 external is only guaranteed to work if you can easily read im
 
 If your Protonect example works fine but it doesn't on Max7 don't forget to check if Max7 is running in 64-bit mode. 
 
-If you encounter any (other) errors relating to libfreenect2 please search the issues () before asking someone. They have a comprehensive list of solved issues that might help you.
+If you encounter any (other) errors relating to libfreenect2 please search the issues (https://github.com/OpenKinect/libfreenect2/issues) before asking someone. They have a comprehensive list of solved issues that might help you.
 
 If you encounter any errors relating to the use of ta.jit.kinect2 on Max7 please post an issue or send me an email. I'll try to do my best...
 
