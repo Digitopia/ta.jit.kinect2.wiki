@@ -2,7 +2,7 @@ The ta.jit.kinect2 external requires a MS Kinect v2, Apple operative system (OS 
 
 Following all the steps (here or given in another site) accurately: 
 
-1) Install 'libfreenect2' from here: https://github.com/OpenKinect/libfreenect2. Follow the steps given on the README.md file
+1) Install 'libfreenect2 release 0.1.1' (https://github.com/OpenKinect/libfreenect2/releases/tag/v0.1.1). Follow the steps given on the README.md file
 
 2) First check if your device is working correctly. To do that compile and install libfreenect2 example "Protonect" (instructions are on the README file of libfreenect2). Then run the Protonect example. 
 Common problems: 
