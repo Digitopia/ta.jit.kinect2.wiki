@@ -17,7 +17,7 @@ Common problems:
    3) ./Protonect cpu 
 
 
-The ta.jit.kinect2 external is only guaranteed to work if you can easily read images from the Protonect example. 
+The ta.jit.kinect2 external is only guaranteed to work if you can read images from the Protonect example. 
 
 If your Protonect example works fine but it doesn't on Max7 don't forget to check if Max7 is running in 64-bit mode. 
 
