@@ -1,4 +1,4 @@
-The ta.jit.kinect2 external requires a MS Kinect v2, Apple operative system (OS X) and MaxMSP version 7 in 64-bit mode.
+The ta.jit.kinect2 external requires a MS Kinect v2, Apple operative system (OS X 10.9 or higher) and MaxMSP version 7 in 64-bit mode.
 
 Following all the steps (here or given in another site) accurately: 
 
